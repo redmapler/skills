@@ -36,6 +36,7 @@ likeprompt-skills/
 | 技能 | 说明 |
 |------|------|
 | [windows-desktop-rpa](skills/.experimental/windows-desktop-rpa/SKILL.md) | Windows 桌面自动化原型，支持定位控件、读写文本、点击并回读结果 |
+| [zhihu-auto-publish](skills/.experimental/zhihu-auto-publish/SKILL.md) | 知乎文章自动发布：主题写作、AI 插画封面、浏览器自动化填写与发布，支持登录态检测与扫码等待 |
 
 ## 单个 Skill 标准结构
 
